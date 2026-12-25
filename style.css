@@ -1,0 +1,879 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: black;
+    color: white;
+}
+
+/* Navigation Section */
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo span {
+    color: #d5f908;
+}
+
+.menu ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu li:hover {
+    color: #d5f908;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.join-button {
+    background-color: #d5f908;
+    color: black;
+    font-weight: 700;
+    height: 40px;
+    width: 115px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 90px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.join-button:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+
+/* Section-1 Hero */
+
+.main-1 {
+    display: flex;
+    width: 100%;
+    height: 400px;
+    position: relative;
+}
+
+.main-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.sub-1 {
+    position: absolute;
+    padding: 50px;
+    width: 450px;
+    margin-top: 15px;
+}
+
+.sub-1 h2 {
+    font-size: 300%;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    line-height: 40px;
+}
+
+h2 span {
+    color: #d5f908;
+    font-style: italic;
+}
+
+.sub-1-p {
+    width: 200px;
+    line-height: 20px;
+}
+
+.heading p {
+    font-size: 20px;
+    line-height: 25px;
+}
+
+.join-us-button {
+    position: absolute;
+    margin-top: 20px;
+    background-color: #d5f908;
+    height: 40px;
+    width: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: 1000;
+    font-family: inherit;
+    border-radius: 90px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.join-us-button span {
+    font-size: 25px;
+    transform: translateY(-4px);
+}
+
+.join-us-button:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+
+/* Section-2A About */
+.about {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 250px;
+    background-color: rgb(34, 33, 33);
+}
+
+.image-1 {
+    height: 90%;
+    width: 45%;
+}
+
+.image-1 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    padding: 15px;
+    border-radius: 15%;
+    outline: 1px solid #d5f908;
+    outline-offset: -15px;
+}
+
+.about-sub {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    gap: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    line-height: 20px;
+}
+
+.about-sub span {
+    color: #d5f908;
+}
+
+.about-sub h3 {
+    font-size: 25px;
+}
+
+.learn-more {
+    background-color: rgb(20, 18, 18);
+    color: #d5f908;
+    height: 35px;
+    width: 150px;
+    border-radius: 90px;
+    border-color: #d5f908;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.learn-more span {
+    font-size: 20px;
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+.learn-more:hover {
+    background-color: #d5f908;
+    color: rgb(20, 18, 18);
+    transform: scale(1.1);
+}
+
+.learn-more:hover span {
+    color: rgb(20, 18, 18);
+}
+
+/* Section-2B Services */
+.services {
+    background-color: rgb(21, 20, 20);
+    padding-top: 25px;
+    padding-left: 17px;
+    height: 210px;
+    width: 100%;
+}
+
+.services h4 {
+    font-size: 20px;
+}
+
+.services-sub {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.fitness {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(33, 32, 32);
+    height: 130px;
+    width: 30%;
+    margin-top: 15px;
+    border-radius: 10%;
+}
+
+/* Section-3 Why choose us */
+.choose {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(33, 32, 32);
+}
+
+.choose h5 {
+    font-size: 25px;
+}
+
+.choose span {
+    color: #d5f908;
+}
+
+.choose-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 30px;
+    column-gap: 50px;
+    row-gap: 50px;
+}
+
+.choose-sub {
+    position: relative;
+    text-align: center;
+}
+
+.choose-sub:nth-child(1)::after,
+.choose-sub:nth-child(3)::after {
+    content: "";
+    position: absolute;
+    right: -25px;
+    top: 5%;
+    height: 80%;
+    width: 1px;
+    background-color: #d5f908;
+
+}
+
+.choose-sub:nth-child(1)::before,
+.choose-sub:nth-child(2)::before {
+    content: "";
+    position: absolute;
+    bottom: -25px;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+    background-color: #d5f908;
+}
+
+/* Section-4A Trainers */
+.trainers {
+    padding: 20px;
+    background-color: rgb(22, 21, 21);
+    width: 100%;
+    line-height: 1.5;
+}
+
+.trainers-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 20px;
+    height: auto;
+    width: 100%;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+.trainers-sub {
+    background-color: rgb(33, 32, 32);
+    text-align: center;
+    border-radius: 10px;
+    width: 80%;
+}
+
+.trainers-sub img {
+    position: relative;
+    object-fit: contain;
+    max-width: 100%;
+    outline: 1px solid #d5f908;
+    border-radius: 10px;
+}
+
+.trainers h5 {
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.trainers p {
+    margin-left: 20px;
+}
+
+.trainers-sub h6 {
+    font-size: 15px;
+}
+
+.trainers-sub p {
+    font-size: 12px;
+    margin-left: -2px;
+}
+
+/* Section-4B Plans */
+.plans {
+    padding: 10px;
+    background-color: rgb(15, 14, 14);
+    width: 100%;
+    height: auto;
+    line-height: 1.5;
+}
+
+.plans h2 {
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+.plans p {
+    padding-left: 20px;
+    padding-bottom: 5px;
+}
+
+.plans-1 {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 5px;
+    width: 100%;
+    height: auto;
+}
+
+.plans-sub {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(33, 32, 32);
+    padding: 8px 5px;
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    border-radius: 10px;
+    line-height: 25px;
+    cursor: pointer;
+    transition: transform 0.9s ease;
+}
+
+.plans-sub:hover {
+    background-color: rgb(15, 14, 14);
+    border: 1px solid #d5f908;
+    transform: scale(1.05);
+}
+
+.plans-sub p {
+    font-size: 25px;
+    font-weight: 600;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.plans span {
+    font-size: 15px;
+    font-weight: 200;
+}
+
+.tick {
+    list-style: none;
+    padding: 0;
+    font-size: 12px;
+}
+
+.tick li::before {
+    content: "✓";
+    color: #d5f908;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 12px;
+}
+
+.get-started {
+    margin-top: auto;
+    height: 35px;
+    width: 120px;
+    background-color: #d5f908;
+    font-weight: 600;
+    font-family: inherit;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.get-started:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+/* Section-5A Testimonials */
+.testimonials {
+    padding: 20px;
+    background-color: rgb(22, 21, 21);
+
+}
+
+.testimonials h2 {
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+.testimonials p {
+    font-style: oblique;
+    font-family: fantasy;
+}
+
+.testimonials-sub {
+    display: flex;
+    align-items: center;
+    padding-top: 10px;
+    gap: 10px;
+}
+
+.testimonials-sub-1 {
+    line-height: 1.5;
+    padding: 10px;
+}
+
+.testimonials-sub img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.testimonials-sub-1 span {
+    color: #d5f908;
+    font-size: 22px;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+/* Section-5B Contact */
+.contact {
+    padding: 20px;
+    background-color: rgb(33, 32, 32);
+}
+
+.contact h4 {
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+.contact-sub {
+    padding-left: 20px;
+    padding-top: 10px;
+}
+
+.contact-sub-1 {
+    list-style: none;
+    padding: 0;
+}
+
+.contact span {
+    color: #d5f908;
+}
+
+.contact li::before {
+    margin-right: 10px;
+    color: #d5f908;
+    font-size: 22px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.contact li:nth-child(1)::before {
+    content: "\2316";
+    font-size: 26px;
+    margin-left: 1.5px;
+}
+
+.contact li:nth-child(2)::before {
+    content: "\260E";
+    margin-left: -2px;
+}
+
+.contact li:nth-child(3)::before {
+    content: "\2709";
+    margin-left: 2px;
+}
+
+.contact li:nth-child(4)::before {
+    content: "\23F1";
+}
+
+.get-in-touch {
+    display: flex;
+    align-items: end;
+    position: relative;
+    height: 200px;
+    width: 100%;
+}
+
+.get-in-touch img {
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+}
+
+.get-in-touch-sub {
+    position: absolute;
+    background-color: #d5f908;
+    margin: 25px 30px;
+    height: 35px;
+    width: 120px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.get-in-touch-sub:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+/* Footer Section */
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-2 {
+    padding: 5px;
+}
+
+.logo-2 p {
+    font-size: 15px;
+}
+
+.logo-2-sub {
+    display: flex;
+    align-items: center;
+}
+
+.logo-2 span {
+    color: #d5f908;
+}
+
+.media {
+    padding: 5px;
+    margin-right: 30px;
+}
+
+.media img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 50px;
+    padding: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.media img:hover {
+    background-color: #d5f908;
+    transform: scale(1.2);
+}
+
+.menu-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+.menu-2-sub {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.menu-2 li:hover {
+    color: #d5f908;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.menu-2 li:not(:last-child)::after {
+    content: "|";
+    margin-left: 10px;
+    pointer-events: none;
+}
+
+.menu-2 li:hover::after {
+    color: white;
+}
+
+.copy-right {
+    padding: 5px;
+    font-family: serif;
+    font-size: 12px;
+}
+
+/* TABLET DEVICE UI */
+@media(min-width:650px) {
+    .nav {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+
+    .sub-1 {
+        margin-left: 100px;
+    }
+
+    .sub-1-p {
+        width: 100%;
+    }
+
+    .about-sub {
+        margin-left: 30px;
+        padding: 40px;
+    }
+
+    .services {
+        padding-left: 25px;
+        height: 210px;
+    }
+
+    .services h4 {
+        margin-left: 30px;
+    }
+
+    .choose {
+        width: 100%;
+        padding-top: 10px;
+
+    }
+
+    .choose-1 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
+        box-sizing: border-box;
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 70px;
+    }
+
+    .choose-sub img {
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .choose-sub::before,
+    .choose-sub::after {
+        display: none;
+    }
+
+    .choose-sub {
+        position: relative;
+        min-width: 0;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        border-right: 1px solid #d5f908;
+    }
+
+    .choose h5 {
+        margin-bottom: -20px;
+    }
+
+    .trainers-1 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
+        width: 100%;
+    }
+
+    .plans {
+        padding: 20px;
+    }
+
+    .plans-1 {
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .section-5-sub {
+        display: flex;
+        width: 100%;
+    }
+
+    .contact {
+        height: auto;
+        padding: 20px;
+        width: 45%;
+        background-color: rgb(22, 21, 21);
+    }
+
+    .testimonials {
+        position: relative;
+        height: auto;
+        padding: 20px;
+        width: 55%;
+    }
+
+    .testimonials::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        top: 7.5%;
+        height: 85%;
+        width: 0.50px;
+        background-color: rgb(62, 61, 61);
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* DESKTOP DEVICE UI */
+@media(min-width:1000px) {
+    .menu ul {
+        gap: 50px;
+    }
+
+    .section-2 {
+        display: flex;
+        height: 250px;
+        align-items: center;
+        width: 100%;
+    }
+
+    .services {
+        height: 100%;
+        width: 40%;
+        padding-right: 25px;
+        padding-top: 50px;
+    }
+
+    .about {
+        display: flex;
+        flex-direction: row-reverse;
+        padding-left: 50px;
+        padding-top: 20px;
+        width: 60%;
+        position: relative;
+        background-color: rgb(21, 20, 20);
+    }
+
+    .about-sub {
+        margin-top: -6px
+    }
+
+    .about,
+    .trainers {
+        position: relative;
+    }
+
+    .about::after,
+    .trainers::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        top: 7.5%;
+        height: 85%;
+        width: 0.50px;
+        background-color: rgb(62, 61, 61);
+    }
+
+    .section-4 {
+        display: flex;
+        width: 100%;
+    }
+
+    .trainers {
+        width: 60%;
+        background-color: rgb(15, 14, 14);
+    }
+
+    .plans {
+        width: 40%;
+    }
+
+    .trainers-sub img {
+        height: 170px;
+        object-fit: cover;
+    }
+
+    .section-5 {
+        display: flex;
+        width: 100%;
+    }
+
+    .section-5-sub {
+        display: flex;
+        align-items: stretch;
+        width: 60%;
+    }
+
+    .testimonials,
+    .contact {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .get-in-touch {
+        position: relative;
+        flex: 1;
+        min-width: 0;
+        width: 40%;
+        height: auto;
+    }
+
+    .get-in-touch img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
